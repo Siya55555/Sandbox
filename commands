@@ -1,0 +1,15 @@
+EXPR: 1 + 2 * 3
+CMD: STATUS
+SCRIPT: WRITE sample.txt hello
+SCRIPT: READ sample.txt
+SCRIPT:
+WRITE test.txt hello
+READ test.txt
+EVAL 5 * 7
+
+
+EXPR: __import__('os').system('dir')
+
+CMD: READ ../secret.txt
+
+CMD: DELETE file.txt
